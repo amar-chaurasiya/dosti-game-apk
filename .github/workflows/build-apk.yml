@@ -29,7 +29,7 @@ jobs:
           mkdir -p www
           cp index.html www/
           npm install
-          npx cap init "Play with friend" "com.dostigame.playwithfriend" --web-dir www
+          npx cap init "Play with friend" "in.amar.dostigame" --web-dir www
           npx cap add android
 
       - name: Set Version Code to 10001
